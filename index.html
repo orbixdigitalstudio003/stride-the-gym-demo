@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>STRIDE Fitness Club | Website demo by ORBIX Digital Studio</title>
+<meta name="description" content="A demo gym website by ORBIX Digital Studio. Every name, photo and number on this page is a placeholder.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1113">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a re-skinnable gym template. Swap the tokens below, the text and the placeholder art, and it becomes any gym's site. The Order section at the end is ORBIX's own. */
+:root{
+  --bg:#0e1113;--bg-2:#14181b;--bg-3:#1b2024;--line:#272e33;
+  --fg:#F3F1EC;--muted:#A3ABB0;
+  --accent:#C3FB07;--accent-hi:#DCFF63;--on-accent:#0e1113;
+  --wa:#25D366;--on-wa:#06260f;
+  --paper:#F3F1EC;--on-paper:#101010;
+  --display:"Anton","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  --ease:cubic-bezier(.22,1,.36,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,figure{margin:0}
+ul{padding:0;list-style:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:var(--accent);color:var(--on-accent)}
+.wrap{max-width:1280px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+@media (min-width:720px){.wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+@media (min-width:1100px){.wrap{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px))}}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.015em;line-height:.95;text-wrap:balance}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+
+/* Demo ribbon */
+.ribbon{background:var(--paper);color:var(--on-paper);font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.ribbon .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 1rem;padding-block:.5rem}
+.ribbon a{display:none;text-decoration:underline;text-underline-offset:3px;min-height:44px;align-items:center}
+@media (min-width:720px){.ribbon a{display:inline-flex}.ribbon .wrap{padding-block:0}.ribbon span{padding-block:.5rem}}
+
+/* Buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.7rem 1.4rem;border-radius:3px;font-weight:700;font-size:.93rem;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s,transform .35s var(--ease);text-align:center;cursor:pointer}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn:active{transform:scale(.98);transition-duration:.12s}
+.btn::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;border-radius:inherit}
+.btn.flash{animation:cta-pop .6s var(--ease)}
+.btn.flash::after{animation:cta-flash .6s var(--ease)}
+@keyframes cta-flash{0%{opacity:.6}100%{opacity:0}}
+@keyframes cta-pop{0%{transform:scale(1)}30%{transform:scale(1.03)}100%{transform:scale(1)}}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-accent{background:var(--accent);color:var(--on-accent)}
+.btn-accent:hover{background:var(--accent-hi)}
+.btn-wa{background:var(--wa);color:var(--on-wa)}
+.btn-wa:hover{background:var(--fg)}
+.btn-line{border-color:#46525a;color:var(--fg);background:transparent}
+.btn-line:hover{border-color:var(--accent);color:var(--accent-hi)}
+.btn-lime{background:var(--accent);color:var(--on-accent)}
+.btn-lime:hover{background:var(--fg)}
+.ribbon :focus-visible{outline-color:var(--on-paper)}
+.btn-sm{min-height:44px;padding:.5rem 1.05rem;font-size:.88rem}
+
+/* Nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(14,17,19,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);opacity:0;transition:opacity .45s var(--ease)}
+.nav.scrolled::before,body.menu-open .nav::before{opacity:1}
+.prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;will-change:transform;pointer-events:none}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.7rem}
+.brand{min-height:44px}
+.brand img{height:34px;width:auto;max-width:none}
+.foot .brand img{height:30px}
+.nav-links{display:none;gap:.25rem}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;font-size:.92rem;font-weight:500;color:#d5dadd;transition:color .3s}
+.nav-links a:hover{color:var(--accent-hi)}
+.nav-cta{display:none}
+.nav-cta.btn-wa{background:transparent;color:var(--fg);border-color:#46525a}
+.nav-cta.btn-wa svg{color:var(--wa)}
+.nav-cta.btn-wa:hover{background:transparent;border-color:var(--wa)}
+.menu-btn{width:44px;height:44px;border:1px solid #3a454c;border-radius:50%;background:transparent;display:inline-flex;align-items:center;justify-content:center}
+.menu-btn span{position:relative;width:16px;height:1.5px;background:var(--fg);transition:background .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1.5px;background:var(--fg);transition:transform .35s var(--ease)}
+.menu-btn span::before{transform:translateY(-5px)}
+.menu-btn span::after{transform:translateY(5px)}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:rotate(-45deg)}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem var(--gutter-r) 1.5rem var(--gutter);display:grid}
+.menu-panel a:not(.btn){font-family:var(--display);font-size:2rem;text-transform:uppercase;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.menu-panel .btn{margin-top:1.25rem}
+@media (min-width:1024px){.nav-links,.nav-cta{display:flex}.menu-btn,.menu-panel{display:none!important}}
+
+/* Status */
+.status{display:inline-flex;align-items:center;gap:.65rem;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;background:var(--bg-2)}
+.status i{position:relative;width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.status.is-open i{background:#4ade80}
+.status.is-open i::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #4ade80;opacity:0;animation:radar 2.6s var(--ease) infinite}
+@keyframes radar{0%{transform:scale(1);opacity:.45}100%{transform:scale(3.4);opacity:0}}
+
+/* Placeholder art */
+.art{position:relative;overflow:hidden;background:var(--bg-3);border-radius:4px}
+.art img,.stage-art img,.thumb img,.lb-art img{width:100%;height:100%;object-fit:cover;filter:contrast(1.06) saturate(.92) brightness(.95)}
+.art::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 125% 105% at 50% 45%,transparent 55%,rgba(14,17,19,.7) 100%)}
+.tag{position:absolute;z-index:2;display:inline-flex;align-items:center;padding:.45rem .85rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--fg);background:rgba(14,17,19,.55);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .4s var(--ease),border-color .3s,background-color .3s}
+
+/* Reveal */
+.reveal{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.pre{opacity:0;transform:translateY(20px)}
+.stage.reveal{transition:clip-path .65s var(--ease)}
+.stage.reveal.pre{opacity:1;transform:none;clip-path:inset(8% 0 0 0)}
+.stage.reveal:not(.pre){clip-path:inset(0 0 0 0)}
+.stage.reveal.pre .stage-art{transform:scale(1.05)}
+
+/* Hero */
+.hero{padding-block:clamp(1.5rem,6vw,5rem) clamp(3rem,7vw,6rem)}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero-grid>*{min-width:0}
+@media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4.5rem}}
+.hero h1{margin-top:1.4rem;font-size:clamp(4rem,12.5vw,9.4rem);line-height:.88}
+.ln{display:block;overflow:hidden;padding-block:.05em;margin-block:-.05em}
+.ln>span{display:block;animation:line-up .6s var(--ease) both;animation-delay:calc(130ms + var(--i)*90ms)}
+.ln.a{color:var(--accent)}
+.lede{margin-top:1.25rem;max-width:31rem;font-size:clamp(1rem,1.4vw,1.15rem);color:#d5dadd}
+.actions{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.fx{animation:fade-up .6s var(--ease) both;animation-delay:var(--d,0ms)}
+@keyframes line-up{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fade-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+.hero-fig{position:relative;margin:0 14px 14px 0;animation:fade-in .6s var(--ease) both;animation-delay:120ms}
+.hero-fig::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--accent);border-radius:4px;opacity:.55}
+.hero-fig .art{position:relative;z-index:1;aspect-ratio:6/7}
+@media (min-width:960px){.hero-fig .art{aspect-ratio:4/5}}
+.hero-fig .art img{animation:settle 1.2s ease-out both;will-change:transform;object-position:56% 50%}
+.hero-fig .tag{left:1rem;top:1rem}
+
+/* Specs */
+.specs{border-block:1px solid var(--line);background:var(--line)}
+.specs-in{display:grid;grid-template-columns:1fr 1fr;gap:1px}
+.specs-in>*{background:var(--bg-2);padding:1.25rem 1.2rem;min-width:0}
+.specs-in>:last-child{grid-column:1/-1}
+.spec .k{display:block;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.spec b{display:block;margin-top:.3rem;font-family:var(--display);font-weight:400;font-size:clamp(1.35rem,5.4vw,1.8rem);text-transform:uppercase;line-height:1.05;color:var(--accent-hi);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.spec .v{display:block;margin-top:.15rem;font-size:.85rem;color:var(--muted)}
+@media (min-width:900px){.specs-in{grid-template-columns:repeat(5,minmax(0,1fr))}.specs-in>:last-child{grid-column:auto}.specs-in>*{padding:1.5rem 1.4rem}}
+
+.sec{padding-block:clamp(4.5rem,9vw,8rem)}
+.band{background:var(--bg-2);border-block:1px solid var(--line)}
+h2.big{font-size:clamp(3rem,7.5vw,6rem)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.25rem 3rem;margin-bottom:2.5rem}
+.head p{max-width:26rem;color:var(--muted)}
+
+/* Tour */
+.stage{position:relative;aspect-ratio:4/3;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--bg-3)}
+.stage-open{position:absolute;inset:0;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.stage-art{position:absolute;inset:0;transition:opacity .35s var(--ease),transform .65s var(--ease)}
+.stage-open::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 125% 105% at 50% 45%,transparent 55%,rgba(14,17,19,.7) 100%)}
+@media (hover:hover){.stage-open:hover .stage-art{transform:scale(1.04)}.stage:hover #stageTag{transform:translateY(-4px);border-color:var(--accent);background:rgba(27,32,36,.75)}}
+.stage.swap .stage-art{opacity:0;transform:scale(1.05)}
+.stage .tag{left:1rem;bottom:1rem}
+.stage .count{left:auto;bottom:auto;right:1rem;top:1rem;font-variant-numeric:tabular-nums}
+.tour{display:grid;gap:.75rem}
+.tour>*{min-width:0}
+@media (min-width:960px){.tour{grid-template-columns:minmax(0,1fr) 230px;gap:1rem}.tour .thumbs{margin-top:0;grid-template-columns:1fr;grid-auto-rows:1fr;gap:.75rem}.tour .thumb{aspect-ratio:auto;min-height:0}.tour .stage{aspect-ratio:3/2}.tour .thumb img{position:absolute;inset:0}}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
+.thumb{position:relative;padding:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--bg-3);aspect-ratio:4/3;opacity:.6;transition:opacity .35s var(--ease),border-color .3s}
+.thumb[aria-pressed="true"]{opacity:1;border-color:var(--accent)}
+@media (hover:hover){.thumb:hover{opacity:1}}
+.thumb span{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .6rem .45rem;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left;background:linear-gradient(0deg,rgba(14,17,19,.92),transparent);display:none}
+@media (min-width:720px){.thumb span{display:block}}
+
+/* Training */
+.train-grid{display:grid;gap:3rem}
+.train-grid>*{min-width:0}
+@media (min-width:960px){.train-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:5rem}.train-lead{position:sticky;top:110px;align-self:start}}
+.train-lead p{margin-top:1.2rem;color:var(--muted);max-width:25rem}
+.train-photo{margin-top:2rem;aspect-ratio:16/9;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg-3)}
+.train-photo img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;filter:contrast(1.06) saturate(.92) brightness(.95)}
+.amen{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.amen li{font-size:.84rem;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem}
+.index{border-top:1px solid var(--line);counter-reset:n}
+.index li{counter-increment:n;border-bottom:1px solid var(--line);transition:border-color .3s}
+.index li:hover{border-bottom-color:var(--accent)}
+.ix{display:grid;grid-template-columns:3rem minmax(0,1fr);align-items:baseline;gap:.25rem 1rem;padding:1.15rem 0}
+.ix::before{content:"0" counter(n);font-family:var(--display);font-size:1.1rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.ix b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.9rem,4vw,2.9rem);line-height:1;transition:transform .45s var(--ease)}
+.ix span{grid-column:2;color:var(--muted);font-size:.92rem;transition:transform .45s var(--ease)}
+@media (hover:hover){.index li:hover .ix b,.index li:hover .ix span{transform:translateX(12px)}}
+
+/* Plans */
+.plans{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;grid-template-columns:1fr}
+@media (min-width:600px){.plans{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.plans{grid-template-columns:repeat(4,1fr)}}
+.plan{display:flex;flex-direction:column;gap:1rem;background:var(--bg);padding:1.7rem 1.5rem 1.5rem;transition:background-color .35s}
+@media (hover:hover){.plan:hover{background:var(--bg-3)}}
+.plan .name{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.plan .dur{display:flex;align-items:baseline;gap:.6rem;font-family:var(--display);text-transform:uppercase;line-height:.85}
+.plan .dur b{font-weight:400;font-size:5.4rem;font-variant-numeric:tabular-nums}
+.plan .dur span{font-size:1.4rem;color:var(--muted)}
+.plan p{color:var(--muted);font-size:.93rem;flex:1}
+.plan .ask{font-size:.8rem;padding-top:1rem;border-top:1px solid var(--line)}
+.plan .btn{width:100%}
+.note{margin-top:1.25rem;font-size:.88rem;color:var(--muted)}
+
+/* Planner (demo gym) */
+.split{display:grid;gap:3rem}
+.split>*{min-width:0}
+@media (min-width:980px){.split{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:5rem;align-items:start}}
+.split-copy p{margin-top:1.2rem;color:var(--muted);max-width:26rem}
+.quick{margin-top:2rem;max-width:26rem;border-top:1px solid var(--line)}
+.quick div{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.92rem;font-variant-numeric:tabular-nums}
+.quick dt{color:var(--muted)}
+.quick dd{margin:0}
+.form{display:grid;gap:1.6rem}
+.form fieldset{border:0;padding:0;margin:0;min-width:0}
+.form legend{padding:0;margin-bottom:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:flex;flex-direction:column;min-height:44px;justify-content:center;padding:.55rem 1.05rem;border:1px solid var(--line);border-radius:4px;font-size:.92rem;font-weight:500;transition:border-color .3s,background-color .3s,color .3s,transform .35s var(--ease)}
+.chip small{font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (hover:hover){.chip:hover span{transform:translateY(-2px);border-color:var(--muted)}}
+.chip:active span{transform:scale(.98);transition-duration:.12s}
+.chip input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip input:checked + span small{color:rgba(14,17,19,.75)}
+.chip input:focus-visible + span{outline:2px solid var(--accent);outline-offset:3px}
+.field label{display:block;margin-bottom:.4rem}
+.field input,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--fg);font-size:1.02rem;padding:.55rem 0 .75rem;border-radius:0;transition:border-color .3s;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#6b777e}
+.field input:focus,.field textarea:focus{outline:none;border-bottom-color:var(--accent)}
+.field-row{display:grid;gap:1.6rem}
+@media (min-width:560px){.field-row{grid-template-columns:1fr 1fr}}
+.msg{background:var(--bg-2);border:1px dashed #3d4a52;border-radius:4px;padding:1rem 1.1rem;font-size:.92rem;color:#dfe5e7;white-space:pre-wrap;word-break:break-word;min-height:6.5rem}
+.form-foot{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center}
+.form-foot small{color:var(--muted);font-size:.82rem}
+
+/* Visit */
+.visit-grid{display:grid;gap:2.5rem}
+.visit-grid>*{min-width:0}
+@media (min-width:980px){.visit-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:4rem;align-items:start}}
+.map-ph{position:relative;border:1px solid var(--line);border-radius:4px;overflow:hidden;height:320px;background:linear-gradient(90deg,transparent 38%,rgba(195,251,7,.28) 38% 39.2%,transparent 39.2%),linear-gradient(0deg,transparent 52%,rgba(195,251,7,.28) 52% 53.4%,transparent 53.4%),linear-gradient(32deg,transparent 60%,rgba(195,251,7,.18) 60% 61%,transparent 61%),repeating-linear-gradient(0deg,#12171a 0 38px,#161c20 38px 76px);display:flex;align-items:flex-end;padding:1.25rem}
+@media (min-width:980px){.map-ph{height:auto;aspect-ratio:4/3}}
+.map-ph i{position:absolute;left:39%;top:42%;width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--accent);transform:translate(-50%,-50%) rotate(-45deg);box-shadow:0 0 0 10px rgba(195,251,7,.18)}
+.map-ph i::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--bg)}
+.map-ph div{position:relative;background:rgba(14,17,19,.94);border:1px solid var(--line);border-radius:3px;padding:.8rem 1.1rem;font-size:.85rem;color:var(--muted)}
+.map-ph b{display:block;font-family:var(--display);font-weight:400;font-size:1.3rem;text-transform:uppercase;letter-spacing:.03em;color:var(--fg)}
+.info h2{font-size:clamp(3rem,6vw,5rem)}
+.info .status{margin-top:1.25rem}
+.hours{margin-top:1.5rem;border-top:1px solid var(--line)}
+.hours .r{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.hours .r span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}
+.hours .r.today,.hours .r.today span:last-child{color:var(--accent)}
+
+/* ORBIX order section */
+.order{background:var(--paper);color:var(--on-paper)}
+.order .label{color:rgba(16,16,16,.65)}
+.order h2{font-size:clamp(3rem,7.5vw,6rem)}
+.order .split-copy p{color:rgba(16,16,16,.78)}
+.order .form .label{color:var(--muted)}
+.order-by{display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;font-weight:700;font-size:.9rem}
+.order-by svg{width:34px;height:34px;color:var(--on-paper)}
+.steps{margin-top:2rem;max-width:26rem;padding:0;list-style:none;border-top:1px solid rgba(16,16,16,.25);counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2rem 1fr;gap:.5rem;padding:.8rem 0;border-bottom:1px solid rgba(16,16,16,.25);font-size:.94rem}
+.steps li::before{content:counter(s);font-family:var(--display);font-size:1.1rem}
+.order .form{background:var(--bg);color:var(--fg);border-radius:6px;padding:clamp(1.4rem,4vw,2.5rem)}
+.order .chip span{border-color:var(--line)}
+.order .chip input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.order .field input:focus,.order .field textarea:focus{border-bottom-color:var(--accent)}
+.order .chip input:focus-visible + span,.order :focus-visible{outline-color:var(--accent)}
+.order .btn-line{border-color:#46525a;color:var(--fg)}
+.order .btn-line:hover{border-color:var(--accent);color:var(--accent)}
+
+footer{border-top:1px solid var(--line);padding-block:2.5rem calc(5.5rem + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.85rem}
+@media (min-width:1024px){footer{padding-bottom:2.5rem}}
+.foot{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+.foot a{text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover{color:var(--accent-hi)}
+
+.float-wa{position:fixed;z-index:40;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;width:52px;border-radius:999px;background:var(--wa);color:var(--on-wa);font-weight:700;font-size:.92rem;box-shadow:0 10px 30px -8px rgba(0,0,0,.7);transition:opacity .3s var(--ease),transform .4s var(--ease)}
+.float-wa svg{width:22px;height:22px}
+.float-wa .t{display:none}
+@media (min-width:600px){.float-wa{width:auto;padding:0 1.15rem}.float-wa .t{display:inline}}
+.float-wa.away,body.menu-open .float-wa{opacity:0;transform:translateY(12px);pointer-events:none}
+@media (min-width:1024px){.float-wa{display:none}}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;background:rgba(8,10,12,.95);opacity:0;transition:opacity .4s var(--ease)}
+.lb.show{opacity:1}
+.lb figure{position:relative;width:min(1100px,92vw);display:flex;flex-direction:column;gap:.9rem;transform:scale(.96);transition:transform .45s var(--ease);touch-action:pan-y}
+.lb.show figure{transform:none}
+.lb .lb-art{aspect-ratio:3/2;max-height:76vh;width:100%;border-radius:3px;overflow:hidden;background:var(--bg-3)}
+.lb .lb-art.sw{animation:lb-in .4s var(--ease)}
+@keyframes lb-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.lb figcaption{font-size:.88rem;color:var(--muted);text-align:center}
+.lb figcaption b{color:var(--fg);margin-right:.6rem}
+.lb-btn{position:absolute;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(14,17,19,.7);display:grid;place-items:center;transition:border-color .3s,background-color .3s,transform .35s var(--ease)}
+.lb-btn:hover{border-color:var(--accent)}
+.lb-btn:active{transform:scale(.94)}
+.lb-btn svg{width:20px;height:20px}
+.lb-close{top:max(16px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+.lb-prev{left:max(12px,env(safe-area-inset-left,0px));top:50%;margin-top:-24px}
+.lb-next{right:max(12px,env(safe-area-inset-right,0px));top:50%;margin-top:-24px}
+.lb-count{position:absolute;top:max(26px,calc(env(safe-area-inset-top,0px) + 10px));left:max(20px,env(safe-area-inset-left,0px));font-size:.8rem;letter-spacing:.14em;color:var(--muted);font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal.pre,.stage.reveal.pre{opacity:1;transform:none;clip-path:none}.stage.reveal.pre .stage-art{transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.3z"/></symbol><symbol id="orbix" viewBox="0 0 64 64" fill="none"><g transform="rotate(-28 32 32)"><path d="M3 32A29 10.5 0 0 1 61 32" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g><circle cx="32" cy="32" r="19" stroke="currentColor" stroke-width="5.5"/><g transform="rotate(-28 32 32)"><path d="M3 32A29 10.5 0 0 0 61 32" style="stroke:var(--paper)" stroke-width="7.5"/><path d="M3 32A29 10.5 0 0 0 61 32" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="58.3" cy="27.6" r="3.8" fill="#101010"/></g></symbol></svg>
+
+<div class="ribbon"><div class="wrap"><span>Website demo by ORBIX Digital Studio. Every name, photo and number below is a placeholder.</span><a href="#order">Order a site like this</a></div></div>
+
+<header class="nav" id="nav">
+  <span class="prog" id="prog" aria-hidden="true"></span>
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="STRIDE Fitness Club, back to top"><img src="img/logo-full.webp" alt="STRIDE" width="121" height="34"></a>
+    <nav class="nav-links" aria-label="Primary"><a href="#floor">The floor</a><a href="#train">Training</a><a href="#plans">Membership</a><a href="#join">Plan a visit</a><a href="#visit">Find us</a></nav>
+    <a class="btn btn-wa btn-sm nav-cta" href="#join" data-wa-demo><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span></span></button>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden><a href="#floor">The floor</a><a href="#train">Training</a><a href="#plans">Membership</a><a href="#join">Plan a visit</a><a href="#visit">Find us</a><a href="#order">Order a site like this</a></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="status fx" style="--d:0ms" data-status-wrap><i></i><span data-status>Open Monday to Saturday, 6 AM to 10 PM</span></p>
+      <h1><span class="ln" style="--i:0"><span>Train</span></span><span class="ln" style="--i:1"><span>with</span></span><span class="ln a" style="--i:2"><span>purpose.</span></span></h1>
+      <p class="lede fx" style="--d:480ms">A neighbourhood gym with a clean floor, coaches who answer questions and plans for every goal. Walk in, look around, and start when you are ready.</p>
+      <div class="actions fx" style="--d:560ms"><a class="btn btn-accent" href="#plans">See memberships</a><a class="btn btn-line" href="#join">Plan your visit</a></div>
+    </div>
+    <figure class="hero-fig"><div class="art"><img src="img/dark-floor.webp" alt="Training floor with benches and dumbbell racks under spot lights" width="1200" height="800" fetchpriority="high" decoding="async"></div><span class="tag">Training floor</span></figure>
+  </div>
+</section>
+
+<section class="specs" aria-label="At a glance"><div class="specs-in" data-stagger>
+  <div class="spec"><span class="k">Hours</span><b>Mon – Sat</b><span class="v">6:00 AM – 10:00 PM</span></div>
+  <div class="spec"><span class="k">Climate</span><b>Air-conditioned</b><span class="v">Unisex, for everyone</span></div>
+  <div class="spec"><span class="k">Connected</span><b>Free Wi-Fi</b><span class="v">On the gym floor</span></div>
+  <div class="spec"><span class="k">Coaching</span><b>Personal training</b><span class="v">One-to-one guidance</span></div>
+  <div class="spec"><span class="k">Pay</span><b>UPI &amp; cards</b><span class="v">At the front desk</span></div>
+</div></section>
+
+<section class="sec" id="floor"><div class="wrap">
+  <div class="head reveal"><h2 class="big">Inside the gym.</h2><p>Pick a zone to look around, then tap the picture to see it full screen. Your own photos go here.</p></div>
+  <div class="tour"><div class="stage reveal" id="stage"><button class="stage-open" id="stageOpen" type="button" aria-label="Open picture full screen"><div class="stage-art" id="stageArt"></div></button><span class="tag" id="stageTag"></span><span class="tag count" id="stageCount"></span></div>
+  <div class="thumbs" id="thumbs" role="group" aria-label="Gym zones"></div></div>
+</div></section>
+
+<section class="sec band" id="train"><div class="wrap train-grid">
+  <div class="train-lead reveal"><h2 class="big">What you can train.</h2><p>From first-day basics to serious lifting, there is a programme for it. Replace this list with the gym's real services.</p>
+    <ul class="amen" aria-label="Facilities"><li>Air-conditioned</li><li>Changing rooms</li><li>Free Wi-Fi</li><li>Drinking water</li></ul>
+    <figure class="train-photo"><img src="img/dumbbells.webp" alt="Rows of dumbbells on a rack" width="1200" height="800" loading="lazy" decoding="async"></figure></div>
+  <ul class="index" data-stagger>
+    <li><div class="ix"><b>Strength training</b><span>Racks, free weights and machines.</span></div></li>
+    <li><div class="ix"><b>Cardio</b><span>Treadmills, bikes and cross trainers.</span></div></li>
+    <li><div class="ix"><b>Weight loss programmes</b><span>A steady plan you can stick to.</span></div></li>
+    <li><div class="ix"><b>Personal training</b><span>Coaching built around your goal.</span></div></li>
+    <li><div class="ix"><b>Diet guidance</b><span>Simple eating advice to match your training.</span></div></li>
+  </ul>
+</div></section>
+
+<section class="sec" id="plans"><div class="wrap">
+  <div class="head reveal"><h2 class="big">Pick your plan.</h2><p>Four lengths to choose from. Prices stay off the page so they are always current; visitors ask on WhatsApp.</p></div>
+  <div class="plans" data-stagger>
+    <article class="plan"><div class="name">Monthly</div><div class="dur"><b>1</b><span>month</span></div><p>A simple way to start and see how the gym suits you.</p><div class="ask">Ask for today's price</div><a class="btn btn-wa" href="#join" data-wa-demo data-plan="Monthly"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp to know more</a></article>
+    <article class="plan"><div class="name">Quarterly</div><div class="dur"><b>3</b><span>months</span></div><p>Long enough to build a routine and see progress.</p><div class="ask">Ask for today's price</div><a class="btn btn-wa" href="#join" data-wa-demo data-plan="Quarterly"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp to know more</a></article>
+    <article class="plan"><div class="name">Half-yearly</div><div class="dur"><b>6</b><span>months</span></div><p>Steady training for a goal that takes time.</p><div class="ask">Ask for today's price</div><a class="btn btn-wa" href="#join" data-wa-demo data-plan="Half-yearly"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp to know more</a></article>
+    <article class="plan"><div class="name">Yearly</div><div class="dur"><b>12</b><span>months</span></div><p>A full year, for members in it for the long run.</p><div class="ask">Ask for today's price</div><a class="btn btn-wa" href="#join" data-wa-demo data-plan="Yearly"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp to know more</a></article>
+  </div>
+  <p class="note">In this demo the WhatsApp buttons open a chat with ORBIX. On a real site they open a chat with the gym.</p>
+</div></section>
+
+<section class="sec band" id="join"><div class="wrap split">
+  <div class="split-copy reveal"><h2 class="big">Plan your first visit.</h2><p>Pick a goal and a time. WhatsApp opens with the message already written. Try it: it is the same tool visitors would use on the gym's site.</p>
+    <dl class="quick"><div><dt>Open</dt><dd>Mon – Sat, 6:00 AM – 10:00 PM</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div><div><dt>Demo number</dt><dd>ORBIX on WhatsApp</dd></div></dl></div>
+  <form class="form reveal" id="enq" novalidate>
+    <fieldset><legend class="label">Your main goal</legend><div class="chips">
+      <label class="chip"><input type="radio" name="goal" value="Strength &amp; muscle"><span>Strength &amp; muscle</span></label>
+      <label class="chip"><input type="radio" name="goal" value="Weight loss"><span>Weight loss</span></label>
+      <label class="chip"><input type="radio" name="goal" value="Personal training"><span>Personal training</span></label>
+      <label class="chip"><input type="radio" name="goal" value="General fitness"><span>General fitness</span></label></div></fieldset>
+    <fieldset><legend class="label">Preferred time</legend><div class="chips">
+      <label class="chip"><input type="radio" name="slot" value="Morning (6 to 11 AM)"><span>Morning<small>6 – 11 AM</small></span></label>
+      <label class="chip"><input type="radio" name="slot" value="Afternoon (11 AM to 4 PM)"><span>Afternoon<small>11 AM – 4 PM</small></span></label>
+      <label class="chip"><input type="radio" name="slot" value="Evening (4 to 10 PM)"><span>Evening<small>4 – 10 PM</small></span></label></div></fieldset>
+    <div class="field"><label class="label" for="enqName">Your name (optional)</label><input type="text" id="enqName" name="name" autocomplete="given-name" placeholder="First name" maxlength="40"></div>
+    <div><div class="label" style="margin-bottom:.6rem">Your message</div><div class="msg" id="enqMsg" aria-live="polite"></div></div>
+    <div class="form-foot"><a class="btn btn-wa" id="enqWa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</a><small>Opens WhatsApp. Nothing is sent until you press send there.</small></div>
+  </form>
+</div></section>
+
+<section class="sec" id="visit"><div class="wrap visit-grid">
+  <div class="reveal"><div class="map-ph"><i aria-hidden="true"></i><div><b>Your map goes here</b>A live Google Map with an "Open in Google Maps" button</div></div></div>
+  <div class="info reveal"><h2>Come and train.</h2>
+    <p class="status" data-status-wrap><i></i><span data-status>Open Monday to Saturday, 6 AM to 10 PM</span></p>
+    <div class="hours" id="hours" data-stagger>
+      <div class="r" data-d="1"><span>Monday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="2"><span>Tuesday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="3"><span>Wednesday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="4"><span>Thursday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="5"><span>Friday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="6"><span>Saturday</span><span>6:00 AM – 10:00 PM</span></div><div class="r" data-d="0"><span>Sunday</span><span>Closed</span></div>
+    </div>
+    <p class="note">Address, phone, Instagram and Facebook links go here.</p>
+  </div>
+</div></section>
+
+<section class="sec order" id="order"><div class="wrap split">
+  <div class="split-copy reveal">
+    <div class="order-by"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#orbix"/></svg>ORBIX Digital Studio</div>
+    <h2>Want a site like this?</h2>
+    <p>Tell us about your business. We turn the demo into your gym's website with your name, photos, hours and WhatsApp number, then send it for your approval.</p>
+    <ol class="steps"><li><span>Send your brief with the form. It opens WhatsApp with everything written out.</span></li><li><span>We reply with the price, the timeline and a short list of photos and details we need.</span></li><li><span>You approve the design, we make your changes, then it goes live on your domain.</span></li></ol>
+  </div>
+  <form class="form reveal" id="order-form" novalidate>
+    <div class="field-row"><div class="field"><label class="label" for="oName">Your name</label><input type="text" id="oName" name="name" autocomplete="name" placeholder="Your name" maxlength="60"></div><div class="field"><label class="label" for="oBiz">Business name</label><input type="text" id="oBiz" name="biz" placeholder="Business name" maxlength="80"></div></div>
+    <div class="field"><label class="label" for="oCity">City or area</label><input type="text" id="oCity" name="city" autocomplete="address-level2" placeholder="For example, Kolkata" maxlength="60"></div>
+    <fieldset><legend class="label">Business type</legend><div class="chips">
+      <label class="chip"><input type="radio" name="type" value="Gym or fitness studio"><span>Gym or fitness studio</span></label>
+      <label class="chip"><input type="radio" name="type" value="Local business"><span>Local business</span></label>
+      <label class="chip"><input type="radio" name="type" value="Clinic or pharmacy"><span>Clinic or pharmacy</span></label>
+      <label class="chip"><input type="radio" name="type" value="Something else"><span>Something else</span></label></div></fieldset>
+    <fieldset><legend class="label">What you already have</legend><div class="chips">
+      <label class="chip"><input type="checkbox" name="have" value="Logo"><span>Logo</span></label>
+      <label class="chip"><input type="checkbox" name="have" value="Photos"><span>Photos</span></label>
+      <label class="chip"><input type="checkbox" name="have" value="Address and hours"><span>Address and hours</span></label>
+      <label class="chip"><input type="checkbox" name="have" value="Services list"><span>Services list</span></label>
+      <label class="chip"><input type="checkbox" name="have" value="Domain name"><span>Domain name</span></label>
+      <label class="chip"><input type="checkbox" name="have" value="Instagram or Facebook"><span>Instagram or Facebook</span></label></div></fieldset>
+    <fieldset><legend class="label">When do you want it live?</legend><div class="chips">
+      <label class="chip"><input type="radio" name="when" value="As soon as possible"><span>As soon as possible</span></label>
+      <label class="chip"><input type="radio" name="when" value="Within 2 weeks"><span>Within 2 weeks</span></label>
+      <label class="chip"><input type="radio" name="when" value="No rush"><span>No rush</span></label></div></fieldset>
+    <div class="field"><label class="label" for="oNote">Anything else we should know?</label><textarea id="oNote" name="note" rows="3" placeholder="Optional" maxlength="400"></textarea></div>
+    <div><div class="label" style="margin-bottom:.6rem">Your order message</div><div class="msg" id="oMsg" aria-live="polite"></div></div>
+    <div class="form-foot"><a class="btn btn-lime" id="oWa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Send order on WhatsApp</a><button class="btn btn-line" id="oCopy" type="button">Copy brief</button></div>
+    <small class="note" style="margin:0">Price and timeline are confirmed on WhatsApp after you send the brief. Nothing is charged here.</small>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><span class="brand" role="img" aria-label="STRIDE Fitness Club"><img src="img/logo-full.webp" alt="" width="107" height="30"></span><span>© <span id="yr">2026</span> STRIDE Fitness Club (demo brand)</span><span>Website demo by <a href="#order">ORBIX Digital Studio</a></span></div></footer>
+
+<a class="float-wa" id="floatWa" href="#order" aria-label="Order a website like this"><svg aria-hidden="true"><use href="#wa"/></svg><span class="t">Order a site</span></a>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Picture viewer">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <figure id="lbFig"><div class="lb-art" id="lbArt"></div><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<script>
+/* Where the demo's WhatsApp messages go. For a real client site, set this to the client's number. */
+var DEMO = { whatsapp: "918918441863", brand: "STRIDE Fitness Club (demo)" };
+
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WA = DEMO.whatsapp;
+
+  /* ---------- Status (Asia/Kolkata) ---------- */
+  var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  function ist() {
+    var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    var g = function (t) { return p.filter(function (x) { return x.type === t; })[0].value; };
+    return { d: DAYS.indexOf(g('weekday')), m: (parseInt(g('hour'), 10) % 24) * 60 + parseInt(g('minute'), 10) };
+  }
+  function renderStatus() {
+    try {
+      var t = ist(), open = t.d !== 0 && t.m >= 360 && t.m < 1320, text;
+      if (open) text = 'Open now · until 10:00 PM';
+      else if (t.d === 0) text = 'Closed today · Opens Monday 6:00 AM';
+      else if (t.m < 360) text = 'Closed · Opens 6:00 AM';
+      else if (t.d === 6) text = 'Closed · Opens Monday 6:00 AM';
+      else text = 'Closed · Opens tomorrow 6:00 AM';
+      $$('[data-status]').forEach(function (el) { el.textContent = text; });
+      $$('[data-status-wrap]').forEach(function (el) { el.classList.toggle('is-open', open); });
+      $$('#hours .r').forEach(function (r) { r.classList.toggle('today', +r.getAttribute('data-d') === t.d); });
+    } catch (e) {}
+  }
+  renderStatus(); setInterval(renderStatus, 30000);
+
+  /* ---------- Menu ---------- */
+  var menuBtn = $('#menuBtn'), menuPanel = $('#menuPanel');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menuPanel.hidden = !open;
+    document.body.classList.toggle('menu-open', open);
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  $$('a', menuPanel).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  /* ---------- Reveals + header + progress ---------- */
+  var nav = $('#nav'), prog = $('#prog');
+  $$('[data-stagger]').forEach(function (g) {
+    Array.prototype.forEach.call(g.children, function (c, i) { c.classList.add('reveal'); c.style.transitionDelay = Math.min(i * 60, 300) + 'ms'; });
+  });
+  if ('IntersectionObserver' in window && !reduce) {
+    var pending = [];
+    var rio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) reveal(e.target); }); }, { threshold: 0.12 });
+    var reveal = function (t) {
+      var i = pending.indexOf(t); if (i < 0) return;
+      pending.splice(i, 1); rio.unobserve(t);
+      (t.hasAttribute('data-stagger') ? Array.prototype.slice.call(t.children) : [t]).forEach(function (n) {
+        n.classList.remove('pre'); setTimeout(function () { n.style.transitionDelay = ''; }, 1100);
+      });
+    };
+    $$('.reveal:not([data-stagger] > *)').concat($$('[data-stagger]')).forEach(function (el) {
+      if (el.getBoundingClientRect().top <= window.innerHeight * 0.92) return;
+      if (el.hasAttribute('data-stagger')) Array.prototype.forEach.call(el.children, function (c) { c.classList.add('pre'); });
+      else el.classList.add('pre');
+      pending.push(el); rio.observe(el);
+    });
+    window.__sweep = function () { pending.slice().forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight * 0.5) reveal(el); }); };
+  }
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.pageYOffset || 0, max = document.documentElement.scrollHeight - window.innerHeight;
+      nav.classList.toggle('scrolled', y > 40);
+      prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+      if (window.__sweep) window.__sweep();
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* Floating button: hide near the order section, planner, hours and footer */
+  var floatWa = $('#floatWa');
+  if ('IntersectionObserver' in window) {
+    var hits = {};
+    var fio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { hits[e.target.id || 'footer'] = e.isIntersecting; });
+      floatWa.classList.toggle('away', Object.keys(hits).some(function (k) { return hits[k]; }));
+    }, { threshold: 0.01 });
+    ['#join', '#visit', '#order', 'footer'].forEach(function (s) { var el = $(s); if (el) fio.observe(el); });
+  }
+
+  /* ---------- Tour pictures. Swap src and text for the client's own photos. ---------- */
+  var ZONES = [
+    { name: 'Functional Lane', desc: 'Open space for conditioning, rigs and turf work.', src: 'img/functional.webp', alt: 'Industrial-style training hall with rigs, benches and a strip of turf', pos: '50% 55%' },
+    { name: 'Free Weights', desc: 'Dumbbells in full racks, with room to lift.', src: 'img/dumbbells.webp', alt: 'Long racks of dumbbells with the training floor behind', pos: '40% 50%' },
+    { name: 'Cardio & Studio', desc: 'Treadmills, bikes, mats and open floor in natural light.', src: 'img/hall.webp', alt: 'Bright gym hall with cardio machines, weight racks and exercise balls', pos: '50% 50%' },
+    { name: 'Strength Floor', desc: 'Benches, racks and plates under the spot lights.', src: 'img/dark-floor.webp', alt: 'Dark strength floor with adjustable benches and loaded dumbbell racks', pos: '50% 50%' }
+  ];
+  var cur = 0, stage = $('#stage'), art = $('#stageArt'), tag = $('#stageTag'), cnt = $('#stageCount'), thumbs = $('#thumbs');
+  function imgOf(z, alt) { var i = new Image(); i.src = z.src; i.alt = alt; i.decoding = 'async'; i.style.objectPosition = z.pos; return i; }
+  ZONES.forEach(function (z, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'thumb'; b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', z.name);
+    b.appendChild(imgOf(z, '')); var sp = document.createElement('span'); sp.textContent = z.name; b.appendChild(sp);
+    b.addEventListener('click', function () { show(i); }); thumbs.appendChild(b);
+  });
+  function show(i, instant) {
+    cur = (i + ZONES.length) % ZONES.length; var z = ZONES[cur];
+    $$('.thumb', thumbs).forEach(function (b, k) { b.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
+    tag.textContent = z.name; cnt.textContent = (cur + 1) + ' / ' + ZONES.length;
+    var apply = function () { art.textContent = ''; art.appendChild(imgOf(z, z.alt)); stage.classList.remove('swap'); };
+    if (instant || reduce) apply(); else { stage.classList.add('swap'); setTimeout(apply, 240); }
+  }
+  show(0, true);
+
+  var lb = $('#lb'), lbArt = $('#lbArt'), lbCap = $('#lbCap'), lbCount = $('#lbCount'), lastFocus = null, lbIdx = 0;
+  function lbSet(i) {
+    lbIdx = (i + ZONES.length) % ZONES.length; var z = ZONES[lbIdx];
+    lbArt.textContent = ''; lbArt.appendChild(imgOf(z, z.alt));
+    lbCap.innerHTML = '<b></b><span></span>'; lbCap.firstChild.textContent = z.name; lbCap.lastChild.textContent = z.desc;
+    lbCount.textContent = (lbIdx + 1) + ' / ' + ZONES.length;
+    if (!reduce) { lbArt.classList.remove('sw'); void lbArt.offsetWidth; lbArt.classList.add('sw'); }
+  }
+  function lbOpen() { lastFocus = document.activeElement; lbSet(cur); lb.hidden = false; document.body.classList.add('locked'); requestAnimationFrame(function () { lb.classList.add('show'); }); $('#lbClose').focus(); }
+  function lbClose() { lb.classList.remove('show'); document.body.classList.remove('locked'); setTimeout(function () { lb.hidden = true; }, reduce ? 0 : 400); show(lbIdx, true); if (lastFocus) lastFocus.focus(); }
+  $('#stageOpen').addEventListener('click', lbOpen);
+  $('#lbClose').addEventListener('click', lbClose);
+  $('#lbPrev').addEventListener('click', function () { lbSet(lbIdx - 1); });
+  $('#lbNext').addEventListener('click', function () { lbSet(lbIdx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lbClose(); });
+  var sx = null;
+  $('#lbFig').addEventListener('pointerdown', function (e) { sx = e.clientX; });
+  $('#lbFig').addEventListener('pointerup', function (e) { if (sx === null) return; var dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 50) lbSet(lbIdx + (dx < 0 ? 1 : -1)); });
+  $('#lbFig').addEventListener('pointercancel', function () { sx = null; });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') { lbClose(); return; }
+    if (e.key === 'ArrowRight') lbSet(lbIdx + 1);
+    if (e.key === 'ArrowLeft') lbSet(lbIdx - 1);
+    if (e.key === 'Tab') {
+      var f = $$('button', lb); if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  /* ---------- Demo gym planner ---------- */
+  var form = $('#enq'), prev = $('#enqMsg'), waLink = $('#enqWa');
+  function flash(btn) { if (reduce) return; btn.classList.remove('flash'); void btn.offsetWidth; btn.classList.add('flash'); }
+  function val(f, n) { return (f.querySelector('input[name=' + n + ']:checked') || {}).value; }
+  var planPick = '';
+  function buildEnq() {
+    var goal = val(form, 'goal'), slot = val(form, 'slot'), name = form.elements.name.value.trim();
+    var lines = ['[DEMO TEST] Hi ' + DEMO.brand + ',' + (name ? ' this is ' + name + '.' : '') + " I'd like to plan a visit."];
+    if (goal) lines.push('Main goal: ' + goal);
+    if (slot) lines.push('Best time to come: ' + slot);
+    if (planPick) lines.push('Interested in: ' + planPick + ' membership');
+    lines.push('Could you share the details and the best time to drop in?');
+    var msg = lines.join('\n'); prev.textContent = msg;
+    waLink.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+  }
+  form.addEventListener('input', function (e) { if (e.target.type === 'text') buildEnq(); });
+  form.addEventListener('change', function () { buildEnq(); flash(waLink); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  $$('[data-wa-demo]').forEach(function (a) {
+    a.addEventListener('click', function () { planPick = a.getAttribute('data-plan') || planPick; buildEnq(); });
+  });
+  buildEnq();
+
+  /* ---------- ORBIX order brief ---------- */
+  var of = $('#order-form'), oMsg = $('#oMsg'), oWa = $('#oWa'), oCopy = $('#oCopy'), briefText = '';
+  function vals(f, n) { return $$('input[name=' + n + ']:checked', f).map(function (x) { return x.value; }); }
+  function buildOrder() {
+    var g = function (n) { return of.elements[n].value.trim(); };
+    var lines = ["Hi ORBIX, I'd like to order a website like the gym demo."];
+    lines.push('Business: ' + (g('biz') || '(add your business name)'));
+    if (g('name')) lines.push('Contact: ' + g('name'));
+    if (g('city')) lines.push('City: ' + g('city'));
+    var t = val(of, 'type'); if (t) lines.push('Type: ' + t);
+    var h = vals(of, 'have'); if (h.length) lines.push('I already have: ' + h.join(', '));
+    var w = val(of, 'when'); if (w) lines.push('Timeline: ' + w);
+    if (g('note')) lines.push('Notes: ' + g('note'));
+    lines.push('Please share the price and what you need from me.');
+    briefText = lines.join('\n'); oMsg.textContent = briefText;
+    oWa.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(briefText);
+  }
+  of.addEventListener('input', buildOrder);
+  of.addEventListener('change', function () { buildOrder(); flash(oWa); });
+  of.addEventListener('submit', function (e) { e.preventDefault(); });
+  oCopy.addEventListener('click', function () {
+    var done = function () { var t = oCopy.textContent; oCopy.textContent = 'Copied'; setTimeout(function () { oCopy.textContent = t; }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(briefText).then(done, fallback); else fallback();
+    function fallback() { var r = document.createRange(); r.selectNodeContents(oMsg); var s = getSelection(); s.removeAllRanges(); s.addRange(r); oCopy.textContent = 'Selected, press Ctrl+C'; }
+  });
+  buildOrder();
+
+  $('#yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
